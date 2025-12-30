@@ -1,0 +1,34 @@
+# --- Flutter 관련 제외 ---
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.packages
+build/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+lib/generated_plugin_registrant.dart
+# 웹 빌드 결과물
+build/web/
+
+# --- Spring Boot (Java/Gradle) 관련 제외 ---
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/resources/architecture.html
+out/
+bin/
+*.class
+
+# --- IDE 및 OS 설정 파일 제외 ---
+.idea/
+.vscode/
+*.swp
+*.iml
+.DS_Store
+Thumbs.db
+
+# --- 환경 변수 및 보안 파일 (중요!) ---
+.env
+*.keystore
+*.jks
